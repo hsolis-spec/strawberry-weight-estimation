@@ -1,0 +1,4 @@
+sample_id,label_source,target_weight_g,split
+berry_001,ground_truth,24.5,train
+berry_002,pseudo,31.2,train
+berry_003,ground_truth,18.6,validation

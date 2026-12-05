@@ -1,0 +1,4 @@
+sample_id,video_id,frame_index,track_id,x1,y1,x2,y2,confidence
+berry_001,example_video,10,1,100,80,180,190,0.91
+berry_001,example_video,11,1,103,81,184,192,0.93
+berry_002,example_video,20,2,240,95,315,205,0.87

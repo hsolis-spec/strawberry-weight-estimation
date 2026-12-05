@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mask_method": "sam2_video_box_prompt_v1",
+  "slice_axis": "principal_major_axis",
+  "slice_width_px": null,
+  "depth_statistic": null,
+  "depth_multiplier": null,
+  "hidden_thickness_model": "alpha_times_visible_width",
+  "hidden_thickness_ratio_alpha": null,
+  "density_model": "constant",
+  "density_g_per_cm3": null,
+  "track_aggregation": null
+}

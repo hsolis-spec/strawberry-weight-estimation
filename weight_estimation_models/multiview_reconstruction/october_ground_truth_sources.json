@@ -1,0 +1,16 @@
+{
+  "mapping_csv": "../../reports/new_weight_collection_tracking_hlg_to_sdr_oct13/recorded_weight_volume_matches/track_to_measurement_mapping.csv",
+  "sources": [
+    {
+      "video_id": "PXL_20261002_233318021",
+      "video": "../../reports/new_weight_collection_tracking_hlg_to_sdr_oct13/PXL_20261002_233318021/PXL_20261002_233318021_HLG_to_SDR.m4v",
+      "tracks_csv": "../../reports/new_weight_collection_tracking_hlg_to_sdr_oct13/PXL_20261002_233318021/raw_botsort_tracked_boxes.csv"
+    },
+    {
+      "video_id": "PXL_20261002_234559551",
+      "video": "../../reports/new_weight_collection_tracking_hlg_to_sdr_oct13/PXL_20261002_234559551/PXL_20261002_234559551_HLG_to_SDR.m4v",
+      "tracks_csv": "../../reports/new_weight_collection_tracking_hlg_to_sdr_oct13/PXL_20261002_234559551/raw_botsort_tracked_boxes.csv"
+    }
+  ]
+}
+

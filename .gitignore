@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv*/
+venv/
+
+# System and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*token*
+*credentials*
+
+# Datasets and annotation exports
+datasets/
+data/
+label_studio_data/
+*.mp4
+*.mov
+*.heic
+*.heif
+
+# Models and cached tensors
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+model_cache/
+checkpoints/
+feature_cache/
+
+# Generated outputs
+runs/
+reports/
+output/
+logs/
+tmp/
+*.tar
+*.tar.gz
+*.zip
+
+# Third-party source checkouts
+weight_estimation_models/depth_pro_vendor/
+external/

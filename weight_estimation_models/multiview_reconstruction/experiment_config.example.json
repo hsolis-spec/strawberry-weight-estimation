@@ -1,0 +1,39 @@
+{
+  "input_preparation": {
+    "max_views_per_berry": 16,
+    "selection": "uniform_time_with_track_fragment_coverage",
+    "minimum_red_contour_mask_pixels": 25,
+    "context_scale": 4.0
+  },
+  "vggt": {
+    "model_id": "facebook/VGGT-1B-Commercial",
+    "depth_confidence_threshold": 5.0,
+    "point_stride": 1,
+    "input_mode": "context",
+    "coordinate_scale": "calibrate_after_native-volume reconstruction"
+  },
+  "mast3r_slam": {
+    "official_commit": "e6f4e3d474fad0e11f561482012be864ba8c3f17",
+    "config": "mast3r_slam_strawberry.yaml",
+    "input_mode": "context",
+    "coordinate_scale": "calibrate after native-volume reconstruction"
+  },
+  "sam3d_objects": {
+    "official_commit": "f91db411c50efee93d8db7aeb323885650f6f722",
+    "input_mode": "crop",
+    "seed": 42,
+    "interpretation": "independent single-view meshes with cross-view disagreement"
+  },
+  "surface_completion": {
+    "primary": "poisson",
+    "poisson_depth": 8,
+    "poisson_scale": 1.1,
+    "diagnostic_upper_bound": "convex_hull",
+    "accept_volume_only_if_watertight": true
+  },
+  "metric_scale": {
+    "status": "not_yet_calibrated",
+    "fit": "one zero-intercept volume multiplier per reconstruction method",
+    "validation_status": "in-sample calibration only until new measured berries arrive"
+  }
+}

@@ -1,0 +1,4 @@
+video_id,frame_index,track_id,confidence,x1,y1,x2,y2
+example_video,10,1,0.91,100,80,180,190
+example_video,11,1,0.93,103,81,184,192
+example_video,20,2,0.87,240,95,315,205

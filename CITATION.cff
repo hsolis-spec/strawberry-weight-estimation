@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite this repository."
+title: "Strawberry Weight Estimation from Tracked Field Video"
+type: software
+authors:
+  - family-names: "Solis"
+    given-names: "Haley"
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: "https://github.com/hsolis-spec/strawberry-weight-estimation"
+abstract: >-
+  Deterministic and multi-view pseudo-labeling pipelines plus track-level
+  ConvNeXt and DINOv2 regressors for strawberry weight estimation from video.
+keywords:
+  - computer vision
+  - agriculture
+  - pseudo-labeling
+  - monocular depth
+  - multi-view reconstruction
+  - weight regression
